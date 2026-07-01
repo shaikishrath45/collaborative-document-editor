@@ -109,4 +109,6 @@ MongoDB continuously stores document information, ensuring persistence and relia
 
 This project successfully demonstrates the implementation of a Real-Time Collaborative Document Editor using modern full-stack web development technologies. It combines React.js, Flask, MongoDB, and Socket.IO to deliver a dynamic and interactive collaborative platform. Through the development of this project, practical knowledge was gained in frontend development, backend integration, database management, WebSocket communication, and real-time application architecture. The project serves as an excellent example of modern collaborative web application development and highlights the importance of real-time data synchronization in contemporary software systems.
 
+#OUTPUT
 
+<img width="1179" height="931" alt="Image" src="https://github.com/user-attachments/assets/efd566c9-93ff-4ce5-ae5e-e9ed72b7733d" />
